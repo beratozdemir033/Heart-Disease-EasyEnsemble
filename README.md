@@ -8,8 +8,6 @@ Bu proje, verilen kalp hastalığı verilerini kullanarak `Heart Disease Status`
 
 Veri setinin orijinal bağlantısı: [Kaggle Heart Disease](https://www.kaggle.com/datasets/oktayrdeki/heart-disease/data)
 
-`heart_disease.csv` dosyasını proje klasörüne koyun. CSV dosyası `.gitignore` ile GitHub dışında tutulur.
-
 ## Algoritma
 
 EasyEnsembleClassifier, çoğunluk sınıfından farklı alt örnek grupları seçer. Her grubu azınlık sınıfıyla dengeler, bu gruplarda AdaBoost modelleri eğitir ve modellerin tahminlerini birleştirir. Böylece sınıf dengesizliğinin öğrenmeyi zorlaştıran etkisini azaltmayı amaçlar.
