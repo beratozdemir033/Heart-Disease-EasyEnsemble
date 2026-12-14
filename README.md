@@ -58,4 +58,3 @@ python -m pip install -r requirements.txt
 python train.py
 ```
 
-Model eğitim amaçlıdır; tıbbi tanı için kullanılmamalıdır.
