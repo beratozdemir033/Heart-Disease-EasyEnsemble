@@ -1,0 +1,39 @@
+﻿feature,category,yes_rate,rows
+Gender,Female,0.2098950524737631,4002
+Gender,Male,0.19076305220883535,3984
+Gender,[gerçek boş],0.0,14
+Exercise Habits,High,0.19814471243042672,2695
+Exercise Habits,Low,0.19884393063583816,2595
+Exercise Habits,Medium,0.20416511714391966,2689
+Exercise Habits,[gerçek boş],0.047619047619047616,21
+Smoking,No,0.19632695292291774,3866
+Smoking,Yes,0.20335684748236438,4111
+Smoking,[gerçek boş],0.21739130434782608,23
+Family Heart Disease,No,0.2012012012012012,3996
+Family Heart Disease,Yes,0.19844455594581034,3986
+Family Heart Disease,[gerçek boş],0.2777777777777778,18
+Diabetes,No,0.19954591321897075,3964
+Diabetes,Yes,0.2002493765586035,4010
+Diabetes,[gerçek boş],0.23076923076923078,26
+High Blood Pressure,No,0.20096300050684238,3946
+High Blood Pressure,Yes,0.19925650557620816,4035
+High Blood Pressure,[gerçek boş],0.15789473684210525,19
+Low HDL Cholesterol,No,0.19886082218920256,4038
+Low HDL Cholesterol,Yes,0.20142059868087264,3942
+Low HDL Cholesterol,[gerçek boş],0.15,20
+High LDL Cholesterol,No,0.19657057654075547,4024
+High LDL Cholesterol,Yes,0.20404551201011378,3955
+High LDL Cholesterol,[gerçek boş],0.09523809523809523,21
+Alcohol Consumption,High,0.20465116279069767,1935
+Alcohol Consumption,Low,0.20604534005037783,1985
+Alcohol Consumption,Medium,0.1909225456339418,2027
+Alcohol Consumption,None,0.19743968488429345,2031
+Alcohol Consumption,[gerçek boş],0.3181818181818182,22
+Stress Level,High,0.2032551097653293,2642
+Stress Level,Low,0.1839640314724616,2669
+Stress Level,Medium,0.21310861423220973,2670
+Stress Level,[gerçek boş],0.15789473684210525,19
+Sugar Consumption,High,0.21064552661381652,2649
+Sugar Consumption,Low,0.1937269372693727,2710
+Sugar Consumption,Medium,0.19457186544342508,2616
+Sugar Consumption,[gerçek boş],0.32,25

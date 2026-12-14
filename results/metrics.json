@@ -1,0 +1,109 @@
+{
+  "metrics": {
+    "accuracy": 0.2,
+    "precision": 0.2,
+    "recall": 1.0,
+    "f1_score": 0.3333333333333333,
+    "roc_auc": 0.4742515625,
+    "average_precision": 0.18827109953253504,
+    "balanced_accuracy": 0.5
+  },
+  "threshold_results": {
+    "default_0.50": {
+      "accuracy": 0.493,
+      "precision": 0.18415637860082304,
+      "recall": 0.4475,
+      "f1_score": 0.260932944606414,
+      "roc_auc": 0.4742515625,
+      "average_precision": 0.18827109953253504,
+      "balanced_accuracy": 0.4759375
+    },
+    "previously_selected_0.32": {
+      "accuracy": 0.2,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1_score": 0.3333333333333333,
+      "roc_auc": 0.4742515625,
+      "average_precision": 0.18827109953253504,
+      "balanced_accuracy": 0.5
+    }
+  },
+  "thresholds": {
+    "default_0.50": 0.5,
+    "previously_selected_0.32": 0.32
+  },
+  "model_params": {
+    "n_estimators": 10,
+    "sampling_strategy": "auto",
+    "replacement": false,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "default_cv_metrics_threshold_0.50": {
+    "accuracy": 0.490625,
+    "precision": 0.19883183256266732,
+    "recall": 0.510625,
+    "f1_score": 0.2862147486424943,
+    "roc_auc": 0.501443896484375,
+    "average_precision": 0.2010714345258261,
+    "balanced_accuracy": 0.498125
+  },
+  "training_cv_metrics_threshold_0.32": {
+    "accuracy": 0.200125,
+    "precision": 0.20002500312539068,
+    "recall": 1.0,
+    "f1_score": 0.3333680591728305,
+    "roc_auc": 0.501443896484375,
+    "average_precision": 0.2010714345258261,
+    "balanced_accuracy": 0.500078125
+  },
+  "easy_ensemble_cv_average_precision": 0.2010714345258261,
+  "easy_ensemble_cv_roc_auc": 0.501443896484375,
+  "ebm_cv": {
+    "average_precision": 0.19360184903267774,
+    "roc_auc": 0.487946484375,
+    "accuracy": 0.50825,
+    "precision": 0.19798136645962733,
+    "recall": 0.478125,
+    "f1": 0.2800146412884334,
+    "balanced_accuracy": 0.496953125
+  },
+  "cv_note": "EasyEnsemble CV bu çalıştırmada aynı sabit ayarlarla hesaplandı. EBM CV değerleri EBM projesinin önceki kayıtlı eğitim CV sonucudur.",
+  "baselines": {
+    "Herkes No": {
+      "accuracy": 0.8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "balanced_accuracy": 0.5
+    },
+    "Herkes Yes": {
+      "accuracy": 0.2,
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1_score": 0.3333333333333333,
+      "balanced_accuracy": 0.5
+    }
+  },
+  "split": {
+    "train_rows": 8000,
+    "test_rows": 2000,
+    "test_size": 0.2,
+    "stratified": true,
+    "random_state": 42,
+    "positive_class": "Yes"
+  },
+  "data_check": {
+    "rows": 10000,
+    "columns": 21,
+    "class_counts": {
+      "No": 8000,
+      "Yes": 2000
+    },
+    "true_missing_cells": 500,
+    "alcohol_literal_None_count": 2554,
+    "alcohol_true_missing_count": 32
+  },
+  "elapsed_seconds": 18.75459630000114,
+  "test_evaluation_limitation": "Aynı test bölümü önceki EBM projesinde görülmüştür; bağımsız/kör test sonucu değildir. Test sonuçlarından eşik seçilmemiştir."
+}
